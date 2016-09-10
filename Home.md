@@ -1,5 +1,5 @@
 Welcome to the insurgency_maps wiki!
 
-This is [SourceMod](https://www.sourcemod.net/) extension for SRCDS - [Insurgency game](http://store.steampowered.com/app/222880/).
+This is [SourceMod](https://www.sourcemod.net/) plugin | extension for SRCDS - [Insurgency game](http://store.steampowered.com/app/222880/).
 
-more info coming someday
+This plugin is help tool for plugin developers.
