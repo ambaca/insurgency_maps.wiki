@@ -1,4 +1,8 @@
 ## In Source Dedicated Server (SRCDS)
+Move files<br>`coops.txt`<br>`pvp.txt`<br>`main.txt`<br>
+into `...addons/sourcemod/configs/insurgency_maps`.
+<br>
+
 Load `insurgency_maps.smx` plugin on your server, `...addons/sourcemod/plugins`.
 <br>
 ## For writing plugins
