@@ -1,3 +1,5 @@
+**Download** [insurgency_maps.zip](https://github.com/ambaca/insurgency_maps/raw/master/insurgency_maps.zip)
+
 ## In Source Dedicated Server (SRCDS)
 Move files<br>`coops.txt`<br>`pvp.txt`<br>`main.txt`<br>
 into `...addons/sourcemod/configs/insurgency_maps`.
