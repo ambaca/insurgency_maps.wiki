@@ -15,6 +15,7 @@ public Action test(int client, int args)
 }
 ```
 <br>
+
 ```sourcepawn
 #include <insurgency_maps>
 
