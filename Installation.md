@@ -1,4 +1,4 @@
-**Download** [insurgency_maps.zip](https://github.com/ambaca/insurgency_maps/raw/master/insurgency_maps.zip)
+**Download** [*.zip](https://github.com/ambaca/insurgency_maps/releases)
 
 ## In Source Dedicated Server (SRCDS)
 Move files<br>`coops.txt`<br>`pvp.txt`<br>`main.txt`<br>
